@@ -1,0 +1,16 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/mark-absences?shift=AM",
+      "schedule": "15 15 * * 1-5"
+    },
+    {
+      "path": "/api/cron/mark-absences?shift=PM",
+      "schedule": "15 21 * * 1-5"
+    },
+    {
+      "path": "/api/cron/mark-absences?shift=AM",
+      "schedule": "45 18 * * 6"
+    }
+  ]
+}
